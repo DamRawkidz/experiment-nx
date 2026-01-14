@@ -1,0 +1,53 @@
+[NX Daemon Server] - 2024-08-20T10:00:11.321Z - Started listening on: /var/folders/lk/h_54q4hd6rg3vg77spj0n9t80000gn/T/058661d09d492eb191f4/d.sock
+[NX Daemon Server] - 2024-08-20T10:00:11.328Z - [WATCHER]: Subscribed to changes within: /Users/ng-dev/Documents/angular/nx-incremental-large-repo (native)
+[NX Daemon Server] - 2024-08-20T10:00:11.338Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2024-08-20T10:00:11.340Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2024-08-20T10:00:11.349Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2024-08-20T10:00:13.023Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2024-08-20T10:00:13.023Z - [REQUEST]: 
+[NX Daemon Server] - 2024-08-20T10:00:13.024Z - [REQUEST]: 
+
+ NX   Failed to parse yarn lockfile
+
+Please open an issue at `https://github.com/nrwl/nx/issues/new?template=1-bug.yml` and provide a reproduction.
+
+Original error: Expected ":" or blank space but "\n" found.
+
+
+SyntaxError: Expected ":" or blank space but "\n" found.
+    at peg$buildStructuredError (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/@yarnpkg/parsers/lib/grammars/syml.js:371:12)
+    at peg$parse (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/@yarnpkg/parsers/lib/grammars/syml.js:1898:11)
+    at parseViaPeg (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/@yarnpkg/parsers/lib/syml.js:109:29)
+    at parseViaJsYaml (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/@yarnpkg/parsers/lib/syml.js:114:16)
+    at parseSyml (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/@yarnpkg/parsers/lib/syml.js:130:12)
+    at parseLockFile (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/plugins/js/lock-file/yarn-parser.js:20:20)
+    at getYarnLockfileNodes (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/plugins/js/lock-file/yarn-parser.js:26:45)
+    at getLockFileNodes (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/plugins/js/lock-file/lock-file.js:40:59)
+    at exports.createNodes (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/plugins/js/index.js:47:64)
+    at /Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/project-graph/plugins/utils.js:47:33
+
+
+ NX   Using `implicitDependencies` for global implicit dependencies configuration is no longer supported.
+
+Use "namedInputs" instead. You can run "nx repair" to automatically migrate your configuration.
+For more information about the usage of "namedInputs" see https://nx.dev/deprecated/global-implicit-dependencies#global-implicit-dependencies
+
+[NX Daemon Server] - 2024-08-20T10:00:13.331Z - [REQUEST]: Responding to the client with an error. Error when preparing serialized project graph. Failed to process project graph. Run "nx reset" to fix this. Please report the issue if you keep seeing it.
+Failed to process project graph. Run "nx reset" to fix this. Please report the issue if you keep seeing it.
+  AggregateCreateNodesError: An error occurred while processing files for the nx/js/dependencies-and-lockfile plugin.
+    - yarn.lock: Expected ":" or blank space but "\n" found.
+      at createNodesFromFiles (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/project-graph/plugins/utils.js:58:15)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async LoadedNxPlugin.createNodes.<computed> (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/project-graph/plugins/internal-api.js:41:28)
+      at async Promise.all (index 1)
+      at async processFilesAndCreateAndSerializeProjectGraph (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/daemon/server/project-graph-incremental-recomputation.js:148:43)
+      at async getCachedSerializedProjectGraphPromise (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/daemon/server/project-graph-incremental-recomputation.js:46:16)
+      at async handleRequestProjectGraph (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/daemon/server/handle-request-project-graph.js:12:24)
+      at async handleResult (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/daemon/server/server.js:130:16)
+      at async handleMessage (/Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/daemon/server/server.js:89:9)
+      at async /Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/daemon/server/server.js:55:9
+[NX Daemon Server] - 2024-08-20T10:00:13.333Z - Done responding to the client null
+[NX Daemon Server] - 2024-08-20T10:00:13.333Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1982. Response time: 2.
+[NX Daemon Server] - 2024-08-20T10:00:13.335Z - Time taken for 'Load Nx Plugin: /Users/ng-dev/Documents/angular/nx-incremental-large-repo/node_modules/nx/src/plugins/project-json/build-nodes/package-json-next-to-project-json' 63.070268999785185ms
+[NX Daemon Server] - 2024-08-20T10:00:13.335Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2024-08-20T10:00:13.336Z - Closed a connection. Number of open connections: 0
